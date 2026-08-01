@@ -1,0 +1,198 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background: #0f172a;
+  color: white;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+.app-container {
+  display: flex;
+  height: 100vh;
+}
+
+/* ================= Sidebar ================= */
+
+.sidebar {
+  width: 260px;
+  background: #111827;
+  padding: 20px;
+  border-right: 1px solid #374151;
+}
+
+.sidebar h2 {
+  margin-bottom: 20px;
+}
+
+.new-chat {
+  width: 100%;
+  padding: 12px;
+  border: none;
+  background: #2563eb;
+  color: white;
+  border-radius: 10px;
+  cursor: pointer;
+  font-size: 15px;
+  margin-bottom: 25px;
+}
+
+.new-chat:hover {
+  background: #1d4ed8;
+}
+
+.history {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.history-item {
+  background: #1f2937;
+  padding: 12px;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.history-item:hover {
+  background: #374151;
+}
+
+/* ================= Main ================= */
+
+.main {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  padding: 25px;
+}
+
+/* ================= Header ================= */
+
+.header {
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+.header h1 {
+  font-size: 36px;
+  margin-bottom: 5px;
+}
+
+.header p {
+  color: #94a3b8;
+}
+
+/* ================= Upload ================= */
+
+.upload-box {
+  background: #1f2937;
+  padding: 18px;
+  border-radius: 12px;
+  margin-bottom: 20px;
+}
+
+.upload-box input {
+  margin-bottom: 15px;
+  color: white;
+}
+
+.upload-box button {
+  padding: 10px 20px;
+  border: none;
+  border-radius: 8px;
+  background: #2563eb;
+  color: white;
+  cursor: pointer;
+}
+
+.upload-box button:hover {
+  background: #1d4ed8;
+}
+
+.upload-box p {
+  margin-top: 12px;
+  color: #22c55e;
+}
+
+/* ================= Chat Window ================= */
+
+.chat-window {
+  flex: 1;
+  overflow-y: auto;
+  background: #111827;
+  border-radius: 12px;
+  padding: 20px;
+  margin-bottom: 20px;
+}
+
+/* ================= Messages ================= */
+
+.user-message {
+  background: #2563eb;
+  color: white;
+  padding: 15px;
+  border-radius: 12px;
+  margin: 15px 0;
+  width: fit-content;
+  max-width: 75%;
+  margin-left: auto;
+}
+
+.ai-message {
+  background: #1f2937;
+  color: white;
+  padding: 15px;
+  border-radius: 12px;
+  margin: 15px 0;
+  width: fit-content;
+  max-width: 75%;
+}
+
+.user-message strong,
+.ai-message strong {
+  display: block;
+  margin-bottom: 8px;
+}
+
+.sources {
+  margin-top: 15px;
+  border-top: 1px solid #374151;
+  padding-top: 10px;
+}
+
+.sources ul {
+  margin-top: 8px;
+  margin-left: 20px;
+}
+
+.sources li {
+  margin-bottom: 6px;
+  color: #60a5fa;
+}
+
+/* ================= Chat Input ================= */
+
+.chat-input {
+  display: flex;
+  gap: 15px;
+}
+
+.chat-input textarea {
+  flex: 1;
+  resize: none;
+  padding: 15px;
+  border-radius: 10px;
+  border: none;
+  font-size: 16px;
+}
+
+.chat-input button {
+  width: 140px;
+  border: none;
+  border-radius: 10px;
+  background: #2563eb
